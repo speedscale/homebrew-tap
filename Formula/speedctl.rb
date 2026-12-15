@@ -3,7 +3,7 @@ require 'open-uri'
 class Speedctl < Formula
   desc "Speedscale CLI"
   homepage "https://speedscale.com/"
-  version "2.5.1624"
+  version "2.5.1643"
 
   # which binary do we need
   @@os = ""
