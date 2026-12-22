@@ -1,7 +1,7 @@
 require 'open-uri'
 
 class Proxymock < Formula
-  desc "proxymock CLI"
+  desc "Replay recorded API traffic locally to catch changes in responses"
   homepage "https://proxymock.io/"
   version "2.5.1677"
 
@@ -49,14 +49,11 @@ class Proxymock < Formula
     ohai <<-NOTICE
 
 Installing or upgrading this formula does not configure coding agents.
-Run `proxymock init` to authenticate with Speedscale.
+Run `proxymock init` once if you haven't configured Speedscale credentials.
 Run `proxymock mcp install` to review optional agent integration.
+See https://docs.speedscale.com/proxymock/getting-started/installation/
 
 NOTICE
-  ohai ""
-  ohai "You can get an api key from https://docs.speedscale.com/proxymock/getting-started/api-key/"
-  ohai ""
-
   end
 
   test do
