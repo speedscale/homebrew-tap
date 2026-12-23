@@ -1,7 +1,7 @@
 require 'open-uri'
 
 class Speedctl < Formula
-  desc "Speedscale CLI"
+  desc "Install Speedscale on Kubernetes and manage Speedscale Cloud resources"
   homepage "https://speedscale.com/"
   version "2.5.1677"
 
@@ -41,10 +41,7 @@ class Speedctl < Formula
 
     ohai <<-NOTICE
 
-
-!! IMPORTANT !!
-
-If this is a fresh speedctl install, you must run `speedctl init`
+Run `speedctl init` if you haven't configured your Speedscale Cloud account.
 
 NOTICE
   end
