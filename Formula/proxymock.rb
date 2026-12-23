@@ -3,7 +3,7 @@ require 'open-uri'
 class Proxymock < Formula
   desc "Replay recorded API traffic locally to catch changes in responses"
   homepage "https://proxymock.io/"
-  version "2.5.1677"
+  version "2.5.1695"
 
   # which binary do we need
   @@os = ""
