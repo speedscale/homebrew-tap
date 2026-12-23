@@ -3,7 +3,7 @@ require 'open-uri'
 class Speedctl < Formula
   desc "Install Speedscale on Kubernetes and manage Speedscale Cloud resources"
   homepage "https://speedscale.com/"
-  version "2.5.1677"
+  version "2.5.1695"
 
   # which binary do we need
   @@os = ""
